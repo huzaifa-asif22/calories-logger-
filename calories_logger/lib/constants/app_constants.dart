@@ -5,7 +5,7 @@ class AppConstants {
 
   // use: flutter run --dart-define=OPENAI_API_KEY=your_key
   static const String openAIApiKey =
-      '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';
+      'OPENAI_API_KEY'; // Replace it with actual key
 
   static const Duration apiTimeout = Duration(seconds: 30);
   static const int maxRetries = 3;
